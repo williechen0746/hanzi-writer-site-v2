@@ -14,7 +14,7 @@
 //   SHELL_VERSION —— 页面、样式、图标等变动时提升，触发外壳重新预缓存
 //   DATA_VERSION  —— 仅当笔画分片的内容或打包格式变化时提升
 // 这样改一次图标或样式，不会让用户白白重下约 12 MB 的字库。
-const SHELL_VERSION = 'v4';
+const SHELL_VERSION = 'v5';
 const DATA_VERSION = 'v3';
 const SHELL_CACHE = `hanzi-shell-${SHELL_VERSION}`;
 const DATA_CACHE = `hanzi-data-${DATA_VERSION}`;
